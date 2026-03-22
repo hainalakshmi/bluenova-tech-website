@@ -1,0 +1,127 @@
+body {
+    body {
+    margin: 0;
+    font-family: Arial;
+    color: white;
+    background: linear-gradient(135deg, #0b0f1a, #111827, #0b0f1a);
+}
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #111827;
+}
+
+nav a {
+    color: #00d4ff;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #00d4ff;
+}.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00d4ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+nav h2 {
+    color: #00d4ff;
+}
+.services {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.services h2 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+.services {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.services h2 {
+    color: #00d4ff;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #00d4ff;
+}
+.portfolio {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.portfolio h1 {
+    color: #00d4ff;
+}
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact h1 {
+    color: #00d4ff;
+}
+
+form input, form textarea {
+    width: 250px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px 20px;
+    background: #00d4ff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
